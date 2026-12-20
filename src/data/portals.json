@@ -7,7 +7,7 @@
     "tags": ["login", "digital-id", "identity", "auth"],
     "description": "Digital identity and single sign-on service for online public portals.",
     "status": "active",
-    "lastVerified": "2026-02-01"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "gazette",
@@ -17,7 +17,7 @@
     "tags": ["gazette", "law", "announcement", "public-notice"],
     "description": "Official gazette for government notices, regulations, and legal publications.",
     "status": "active",
-    "lastVerified": "2026-01-28"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "mof-portal",
@@ -27,7 +27,7 @@
     "tags": ["finance", "budget", "tender", "procurement"],
     "description": "Ministry portal for budget information, notices, and procurement updates.",
     "status": "active",
-    "lastVerified": "2026-01-20"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "mira-portal",
@@ -37,7 +37,7 @@
     "tags": ["tax", "business", "payment", "return"],
     "description": "Tax services, guidance, and payments for individuals and businesses.",
     "status": "active",
-    "lastVerified": "2026-02-01"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "immigration-imuga",
@@ -47,7 +47,7 @@
     "tags": ["travel", "immigration", "arrival", "departure"],
     "description": "Traveller declaration portal for arrivals and departures in Maldives.",
     "status": "active",
-    "lastVerified": "2026-01-30"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "foreign-affairs",
@@ -57,7 +57,7 @@
     "tags": ["diplomatic", "consular", "passport", "travel-advice"],
     "description": "Consular information, diplomatic services, and travel advisories.",
     "status": "active",
-    "lastVerified": "2026-01-22"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "education-ministry",
@@ -67,7 +67,7 @@
     "tags": ["education", "school", "policy", "student"],
     "description": "Ministry updates, circulars, and policy information for education.",
     "status": "active",
-    "lastVerified": "2026-01-29"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "health-ministry",
@@ -77,7 +77,7 @@
     "tags": ["health", "policy", "public-health", "hospital"],
     "description": "Health policy updates, guidance, and public health resources.",
     "status": "active",
-    "lastVerified": "2026-01-24"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "aasandha",
@@ -87,7 +87,7 @@
     "tags": ["insurance", "health", "claim", "benefit"],
     "description": "National health insurance services, claims, and scheme information.",
     "status": "active",
-    "lastVerified": "2026-01-24"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "job-center",
@@ -96,8 +96,8 @@
     "ministryId": "economic-development",
     "tags": ["job", "career", "employment", "recruitment"],
     "description": "Job discovery portal connecting employers with job seekers.",
-    "status": "active",
-    "lastVerified": "2026-01-31"
+    "status": "deprecated",
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "business-registration",
@@ -107,17 +107,17 @@
     "tags": ["business", "registration", "company", "license"],
     "description": "Online company registration and business licensing services.",
     "status": "active",
-    "lastVerified": "2026-01-31"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "transport-portal",
-    "url": "https://transport.gov.mv",
-    "title": "Transport Portal",
-    "ministryId": "transport-civil-aviation",
-    "tags": ["transport", "vehicle", "license", "road"],
-    "description": "Transport-related notices, forms, and licensing resources.",
+    "url": "https://trade.gov.mv",
+    "title": "Economic Development and Trade Portal",
+    "ministryId": "economic-development",
+    "tags": ["trade", "commerce", "economic", "business"],
+    "description": "Ministry portal for economic development, trade, and commerce services.",
     "status": "active",
-    "lastVerified": "2026-01-19"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "pension-portal",
@@ -127,7 +127,7 @@
     "tags": ["pension", "retirement", "account", "statement"],
     "description": "Pension account access, statements, and retirement information.",
     "status": "active",
-    "lastVerified": "2026-01-25"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "mma-portal",
@@ -137,7 +137,7 @@
     "tags": ["bank", "finance", "currency", "regulation"],
     "description": "Monetary and financial regulatory information from MMA.",
     "status": "active",
-    "lastVerified": "2026-01-27"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "stelco-ebill",
@@ -147,7 +147,7 @@
     "tags": ["electricity", "utility", "bill", "payment"],
     "description": "Electricity bill viewing and payment services for STELCO customers.",
     "status": "active",
-    "lastVerified": "2026-01-17"
+    "lastVerified": "2026-12-20"
   },
   {
     "id": "fuvahmulah-council",
@@ -157,6 +157,6 @@
     "tags": ["council", "municipal", "application", "permit"],
     "description": "City-level services, notices, and permit applications.",
     "status": "active",
-    "lastVerified": "2026-01-16"
+    "lastVerified": "2026-12-20"
   }
 ]
