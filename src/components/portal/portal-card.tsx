@@ -19,8 +19,17 @@ export function PortalCard({ portal }: PortalCardProps) {
   return (
     <Card className="h-full bg-white/90 border-0">
       <CardHeader>
-        <CardTitle>{portal.title}</CardTitle>
-        <CardDescription>{portal.ministryName}</CardDescription>
+        <div className="flex items-start justify-between gap-2">
+          <div className="space-y-1.5">
+            <CardTitle>{portal.title}</CardTitle>
+            <CardDescription>{portal.ministryName}</CardDescription>
+          </div>
+          {portal.status === "deprecated" ? (
+            <Badge className="border-red-200 bg-red-50 text-red-700">
+              Deprecated
+            </Badge>
+          ) : null}
+        </div>
       </CardHeader>
       <CardContent className="space-y-4">
         <p className="text-sm text-zinc-700">{portal.description}</p>
